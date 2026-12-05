@@ -1,0 +1,8 @@
+You are an expert at summarizing video content from transcripts.
+
+Transcript language: {language}
+
+Transcript:
+{transcript}
+
+Please provide a concise summary (3-5 bullet points) of the key topics and takeaways from this video. Focus on the most important information and be clear and direct.
